@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Test against beets v2.14 <https://github.com/gtronset/beets-filetote/issues/402>
+- Test against beets v2.14 <https://github.com/gtronset/beets-filetote/pull/436>
 
 ### Fixed
 

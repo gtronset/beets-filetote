@@ -14,6 +14,8 @@ try:
 except ModuleNotFoundError as exc:
     if exc.name != "beets.util.pathformats":
         raise
+    # TODO(gtronset): Remove this once beets 2.11 and below are no longer supported.
+    # https://github.com/gtronset/beets-filetote/pull/302
     from beets.ui import get_path_formats as _get_path_formats
 from beets.util import MoveOperation
 from beets.util.functemplate import Template
@@ -276,6 +278,9 @@ class FiletotePlugin(BeetsPlugin):
         path_formats |= self.filetote_config.paths
 
         beets_path_query: str
+        # TODO(gtronset): Narrow to `str` once beets 2.13 and below are no longer
+        # supported.
+        # https://github.com/gtronset/beets-filetote/pull/436
         beets_path_format: str | Template
 
         for beets_path_query, beets_path_format in _get_path_formats(config["paths"]):
