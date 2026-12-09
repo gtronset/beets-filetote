@@ -1,3 +1,4 @@
+from collections.abc import Iterator
 from pathlib import Path
 from re import Pattern
 
@@ -17,6 +18,7 @@ class Library(Database):
         path_formats: list[tuple[str, str]] = [],
         replacements: list[str] | None = None,
     ): ...
+    def items(self, query: str | None = None) -> Iterator[Item]: ...
 
 class LibModel(Model):
     @property
@@ -25,6 +27,7 @@ class LibModel(Model):
 class Item(LibModel):
     id: int | None
     path: bytes
+    album: str
     disctotal: int
 
     def __init__(self) -> None: ...

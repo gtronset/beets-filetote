@@ -9,6 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Align type helpers and test fixtures with beets v2.13 APIs by @treyturner
+  <https://github.com/gtronset/beets-filetote/pull/373>
+- Support beets v2.14 by running CLI tests through beets' command handlers by
+  @treyturner <https://github.com/gtronset/beets-filetote/pull/436>
+
 ## [1.3.7] - 2026-08-04
 
 ### Changed

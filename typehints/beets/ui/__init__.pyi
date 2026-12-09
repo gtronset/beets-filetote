@@ -1,5 +1,15 @@
+from collections.abc import Callable
+from optparse import OptionParser, Values
 from typing import Any
 
-from beets.util.functemplate import Template
+from beets.library import Library
+from beets.util.pathformats import PathFormat
 
-def get_path_formats(subview: Any | None = None) -> list[tuple[str, Template]]: ...
+class Subcommand:
+    name: str
+    parser: OptionParser
+    func: Callable[[Library, Values, list[str]], None]
+
+# TODO(gtronset): Remove this once beets 2.11 and below are no longer supported.
+# https://github.com/gtronset/beets-filetote/pull/302
+def get_path_formats(subview: Any | None = None) -> list[PathFormat]: ...
