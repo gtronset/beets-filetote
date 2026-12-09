@@ -9,12 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Test against beets v2.14 <https://github.com/gtronset/beets-filetote/issues/402>
+
 ### Fixed
 
 - Run CLI integration tests through Beets' command handlers to support the command
-  API refactor on Beets `master`, while retaining compatibility with older releases.
+  API refactor in Beets v2.14, while retaining compatibility with older releases.
 - Keep Beets `master` installed during its mypy check instead of resyncing to the
-  locked release, and accept the string path formats returned by newer Beets.
+  locked release, and accept the string path formats returned by Beets v2.14+.
 
 ## [1.3.7] - 2026-08-04
 

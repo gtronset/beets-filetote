@@ -151,6 +151,7 @@ env_list = [
     "beets-2_11",
     "beets-2_12",
     "beets-2_13",
+    "beets-2_14",
     "beets-master",
 ]
 
@@ -432,6 +433,33 @@ commands_pre = [
 [tool.tox.env.beets-2_13]
 description = "Test with beets~=2.13.0"
 set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.13.0" }
+commands_pre = [
+    [
+        "uv",
+        "sync",
+        "--active",
+        "--frozen",
+        "--no-install-project",
+        "--no-install-package",
+        "beets",
+        "--group",
+        "dev",
+        "--group",
+        "test",
+    ],
+    [
+        "uv",
+        "pip",
+        "install",
+        "--python",
+        "{envpython}",
+        "{env:BEETS_SPEC}",
+    ],
+]
+
+[tool.tox.env.beets-2_14]
+description = "Test with beets~=2.14.0"
+set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.14.0" }
 commands_pre = [
     [
         "uv",
