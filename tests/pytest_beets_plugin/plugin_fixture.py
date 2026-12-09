@@ -409,7 +409,11 @@ class BeetsPluginFixture(BeetsAssertions, MediaCreator):
     def _run_subcommand(
         self, name: Literal["move", "modify", "update"], args: list[str]
     ) -> None:
-        """Use Beets' CLI parser and handler across internal helper API changes."""
+        """Run a Beets CLI command through its parser and handler.
+
+        Avoids calling internal helpers (`move_items`, `modify_items`, etc.)
+        directly, as their signatures change between Beets versions.
+        """
         command = next(cmd for cmd in default_commands if cmd.name == name)
         opts, positional_args = command.parser.parse_args(args)
         command.func(self.lib, opts, positional_args)
