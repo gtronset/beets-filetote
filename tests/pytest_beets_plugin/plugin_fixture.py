@@ -431,14 +431,14 @@ class BeetsPluginFixture(BeetsAssertions, MediaCreator):
         args = []
         if dest_dir is not None:
             args.extend(["--dest", util.syspath(dest_dir)])
-        for option, enabled in (
-            ("--album", album),
-            ("--copy", copy),
-            ("--pretend", pretend),
-            ("--export", export),
-        ):
-            if enabled:
-                args.append(option)
+        if album:
+            args.append("--album")
+        if copy:
+            args.append("--copy")
+        if pretend:
+            args.append("--pretend")
+        if export:
+            args.append("--export")
         self._run_subcommand("move", [*args, "--", *shlex.split(query)])
 
     def _run_cli_modify(  # ruff: ignore[too-many-arguments]
