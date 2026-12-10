@@ -9,6 +9,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Bump dependencies <https://github.com/gtronset/beets-filetote/pull/438>
+    - beets (locked, dev) from 2.13.1 to 2.14.1
+    - mypy from 2.3.0 to 2.4.1
+    - ruff from 0.16.1 to 0.17.6
+    - semgrep from 1.171.0 to 1.189.0
+    - typeguard from 4.5.2 to 4.7.0
+    - uv-build requirement from <0.12 to <0.14
+    - pre-commit: markdownlint-cli2 v0.24.0, pyupgrade v3.22.0, typos v1.51.1,
+      validate-pyproject v0.27
+    - actions/attest 4.2.2, actions/checkout 7.0.1, actions/download-artifact 8.0.2,
+      actions/setup-python 7.1.0, actions/upload-artifact 7.0.2,
+      astral-sh/setup-uv 10.3.2, crate-ci/typos 1.51.1,
+      DavidAnson/markdownlint-cli2-action 24.2.0, pypa/gh-action-pypi-publish 1.14.3
+    - Refresh remaining locked dependencies
+- Use per-job uv caches in CI <https://github.com/gtronset/beets-filetote/pull/438>
+
 ## [1.3.8] - 2026-12-09
 
 ### Changed
