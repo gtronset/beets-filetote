@@ -82,6 +82,18 @@ class TestTypeErrorFunctions:
             " string (`str`), got `<class 'list'>`"
         )
 
+        # Fail the value isn't a list, when a list is expected
+        with pytest.raises(TypeError) as wrong_value_type_test:
+            filetote_dataclasses._validate_types_dict(
+                ["test"], {"key": "*.*"}, list, list_subtype=str
+            )
+
+        assert (
+            str(wrong_value_type_test.value)
+            == 'Key "key"\'s Value for Filetote config key "[test]" should be of type'
+            " list of strings (`list[str]`), got `<class 'str'>`"
+        )
+
         # Fail the inner list value isn't a string
         with pytest.raises(TypeError) as wrong_value_type_test:
             filetote_dataclasses._validate_types_dict(

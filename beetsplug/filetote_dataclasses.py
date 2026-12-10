@@ -303,7 +303,12 @@ def _validate_types_dict(
             )
 
         if not isinstance(value, field_type):
-            _raise_type_validation_error(field_name, "string (`str`)", value, key, True)
+            expected_type = (
+                "list of strings (`list[str]`)"
+                if field_type is list
+                else "string (`str`)"
+            )
+            _raise_type_validation_error(field_name, expected_type, value, key, True)
 
         if list_subtype:
             for elem in value:

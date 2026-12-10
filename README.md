@@ -32,7 +32,16 @@ Or if you have installed beets via `pipx`:
 pipx inject beets beets-filetote
 ```
 
-This ensures the plugin is installed into the same virtual environment as beets.
+Or if you have installed beets via `uv tool`:
+
+```sh
+uv tool install --with beets-filetote beets
+```
+
+`uv tool install` replaces the tool's environment, so include any beets extras in the
+same command, e.g. `uv tool install --force --with beets-filetote "beets[fetchart,lyrics]"`.
+
+These ensure the plugin is installed into the same virtual environment as beets.
 
 ## Configuration
 
@@ -766,8 +775,12 @@ Would become:
 ```yaml
 filetote:
   patterns:
-    all: "*.*"
+    all:
+      - "*.*"
 ```
+
+Note that Filetote expects each pattern group to be a list of patterns, even when there
+is only one.
 
 Path definitions can also be specified similar to the way that `extrafiles` does;
 however, unlike `extrafiles` which would implicitly append the original filename to any
