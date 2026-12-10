@@ -22,6 +22,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Run tox environments on their intended Python version (not the `.python-version` pin)
   and update pinned Python versions to their latest patches
   <https://github.com/gtronset/beets-filetote/pull/449>
+- Improve installation documentation and fix misleading error message relating to `patterns`
+  <https://github.com/gtronset/beets-filetote/pull/450>
 
 ## [1.3.9] - 2026-12-09
 
