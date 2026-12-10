@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Remove unused `toml` dev dependency <https://github.com/gtronset/beets-filetote/pull/452>
+
 ## [1.4.0] - 2026-12-10
 
 ### Changed
