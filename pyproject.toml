@@ -47,6 +47,7 @@ build-backend = "uv_build"
 
 [tool.uv]
 # beets v2.15+ requires Python 3.11.5+; the package itself still supports 3.11+.
+# TODO(gtronset): Remove once the minimum Python is >=3.11.5 (or 3.12).
 environments = ["python_full_version >= '3.11.5'"]
 
 [tool.uv.build-backend]
