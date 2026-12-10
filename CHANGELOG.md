@@ -26,6 +26,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
       DavidAnson/markdownlint-cli2-action 24.2.0, pypa/gh-action-pypi-publish 1.14.3
     - Refresh remaining locked dependencies
 - Use per-job uv caches in CI <https://github.com/gtronset/beets-filetote/pull/438>
+- Fix Dependabot pre-commit groupings and group minor/patch updates
+  <https://github.com/gtronset/beets-filetote/pull/439>
 
 ## [1.3.8] - 2026-12-09
 
