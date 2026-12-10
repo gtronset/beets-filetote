@@ -14,6 +14,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Support beets v2.15 <https://github.com/gtronset/beets-filetote/pull/446>
 - Support Python 3.15 and drop Python 3.10 (beets v2.15 requires Python 3.11.5+)
   <https://github.com/gtronset/beets-filetote/pull/447>
+- Update CI runners from Ubuntu 24.04 to 26.04
+  <https://github.com/gtronset/beets-filetote/pull/448>
 
 ### Fixed
 
