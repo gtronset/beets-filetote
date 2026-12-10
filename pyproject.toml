@@ -165,7 +165,7 @@ env_list = [
 description = "Run test under {base_python}"
 package = "skip"
 allowlist_externals = ["uv"]
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba" }
 commands_pre = [
     [
         "uv",
@@ -195,7 +195,7 @@ commands = [
 
 [tool.tox.env.beets-2_4]
 description = "Test with beets~=2.4.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.4.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.4.0" }
 commands_pre = [
     [
         "uv",
@@ -222,7 +222,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_5]
 description = "Test with beets~=2.5.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.5.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.5.0" }
 commands_pre = [
     [
         "uv",
@@ -249,7 +249,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_6]
 description = "Test with beets~=2.6.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.6.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.6.0" }
 commands_pre = [
     [
         "uv",
@@ -276,7 +276,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_7]
 description = "Test with beets~=2.7.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.7.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.7.0" }
 commands_pre = [
     [
         "uv",
@@ -303,7 +303,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_8]
 description = "Test with beets~=2.8.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.8.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.8.0" }
 commands_pre = [
     [
         "uv",
@@ -330,7 +330,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_9]
 description = "Test with beets~=2.9.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.9.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.9.0" }
 commands_pre = [
     [
         "uv",
@@ -357,7 +357,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_10]
 description = "Test with beets~=2.10.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.10.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.10.0" }
 commands_pre = [
     [
         "uv",
@@ -384,7 +384,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_11]
 description = "Test with beets~=2.11.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.11.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.11.0" }
 commands_pre = [
     [
         "uv",
@@ -411,7 +411,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_12]
 description = "Test with beets~=2.12.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.12.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.12.0" }
 commands_pre = [
     [
         "uv",
@@ -438,7 +438,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_13]
 description = "Test with beets~=2.13.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.13.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.13.0" }
 commands_pre = [
     [
         "uv",
@@ -465,7 +465,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_14]
 description = "Test with beets~=2.14.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.14.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.14.0" }
 commands_pre = [
     [
         "uv",
@@ -492,7 +492,7 @@ commands_pre = [
 
 [tool.tox.env.beets-2_15]
 description = "Test with beets~=2.15.0"
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.15.0" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets~=2.15.0" }
 commands_pre = [
     [
         "uv",
@@ -520,7 +520,7 @@ commands_pre = [
 [tool.tox.env.beets-master]
 description = "Test with beets from master branch"
 base_python = ["3"]
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets@git+https://github.com/beetbox/beets.git@master" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets@git+https://github.com/beetbox/beets.git@master" }
 commands_pre = [
     [
         "uv",
@@ -590,7 +590,7 @@ commands = [["uv", "run", "--active", "mypy"]]
 description = "Type-check against beets master's actual types"
 package = "skip"
 allowlist_externals = ["uv"]
-set_env = { PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets@git+https://github.com/beetbox/beets.git@master" }
+set_env = { UV_PYTHON = "{envpython}", PIP_ONLY_BINARY = "llvmlite,numba", BEETS_SPEC = "beets@git+https://github.com/beetbox/beets.git@master" }
 commands_pre = [
     [
         "uv",
