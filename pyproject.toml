@@ -21,6 +21,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: Implementation :: CPython",
 ]
 dependencies = ["beets>=2.4.0", "mediafile>=0.12.0"]
@@ -141,6 +142,7 @@ env_list = [
     "3.12",
     "3.13",
     "3.14",
+    "3.15",
     "beets-2_4",
     "beets-2_5",
     "beets-2_6",

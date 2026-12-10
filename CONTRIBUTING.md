@@ -114,7 +114,7 @@ Available `tox` environments:
 
 | Environment                | Description                                                |
 |----------------------------|------------------------------------------------------------|
-| `3.10` – `3.14`            | Test against a specific Python version                     |
+| `3.10` – `3.15`            | Test against a specific Python version                     |
 | `beets-2_4` – `beets-2_15` | Test with beets `~=2.4` through `~=2.15`, respectively     |
 | `beets-master`             | Test with beets from `master` branch                       |
 | `lint`                     | Lint source code (`ruff check`)                            |
