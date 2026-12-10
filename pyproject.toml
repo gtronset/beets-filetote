@@ -5,7 +5,7 @@ name = "beets-filetote"
 version = "1.3.9"
 description = "A beets plugin to copy/moves non-music extra files, attachments, and artifacts during the import process."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Gavin Tronset", email = "gtronset@gmail.com" }]
@@ -16,7 +16,6 @@ classifiers = [
     "Environment :: Console",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -46,6 +45,10 @@ test = [
 requires = ["uv_build>=0.11.21,<0.14"]
 build-backend = "uv_build"
 
+[tool.uv]
+# beets v2.15+ requires Python 3.11.5+; the package itself still supports 3.11+.
+environments = ["python_full_version >= '3.11.5'"]
+
 [tool.uv.build-backend]
 module-name = "beetsplug"
 module-root = ""
@@ -70,7 +73,7 @@ line-length = 88
 # namespace-packages = ["beetsplug"]
 preview = true
 src = ["beetsplug", "tests", "typehints"]
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 ignore = [
@@ -137,7 +140,6 @@ keep-runtime-typing = true
 requires = ["tox>=4.22"]
 min_version = "4.22"
 env_list = [
-    "3.10",
     "3.11",
     "3.12",
     "3.13",
