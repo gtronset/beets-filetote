@@ -60,7 +60,7 @@ repos:
 
     - repo: https://github.com/adhtruong/mirrors-typos
       # https://github.com/crate-ci/typos/issues/390
-      rev: becd063d63e29765b8d07e15567044e5497809ce # v1.51.1
+      rev: 5280ee0148fe2a0d85f0ff9f7c0ad52e24f35aa6 # v1.53.0
       hooks:
           - id: typos
             exclude: "(_typos.toml|.gitignore)"

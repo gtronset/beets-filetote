@@ -29,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix Dependabot pre-commit groupings and group minor/patch updates
   <https://github.com/gtronset/beets-filetote/pull/439>
 - Bump astral-sh/setup-uv from 10.3.2 to 10.4.2 in the github-actions group <https://github.com/gtronset/beets-filetote/pull/441>
+- Bump the "typos" group with 2 updates across multiple ecosystems <https://github.com/gtronset/beets-filetote/pull/443>
 
 ## [1.3.8] - 2026-12-09
 
