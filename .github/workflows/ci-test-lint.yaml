@@ -74,6 +74,8 @@ jobs:
 
         env:
             TOXENV: ${{ matrix.toxenv || matrix.python-version }}
+            # Sets tox to the matrix Python version.
+            UV_PYTHON: ${{ matrix.python-version }}
 
         runs-on: ${{ matrix.os }}
 
