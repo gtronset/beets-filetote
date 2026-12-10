@@ -25,7 +25,6 @@ For general information of working with beets plugins, see the beets' documentat
 
 ```sh
 pipx install uv tox prek
-uv python install
 ```
 
 **2. Clone the repository and install the plugin:**
@@ -33,6 +32,7 @@ uv python install
 ```sh
 git clone https://github.com/gtronset/beets-filetote.git
 cd beets-filetote
+uv python install
 uv sync --frozen --group dev --group lint --group test
 ```
 
@@ -214,3 +214,7 @@ Version support follows these guidelines:
 - CI tests every supported Python version against the locked beets version. Each
   supported beets version is also tested on the newest Python version that release
   officially supports (per its PyPI classifiers).
+- `.python-version` (default for development, lint, and release) and `.python-versions`
+  (all supported versions, for local `tox` runs) pin exact patch versions. Update them
+  when adding or dropping a Python version, choosing patches available to both
+  `uv python install` and `actions/setup-python` (uv's builds can lag behind).
