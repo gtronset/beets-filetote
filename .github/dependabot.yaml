@@ -21,6 +21,12 @@ multi-ecosystem-groups:
             time: "04:00"
         labels:
             - "dependencies"
+    markdownlint:
+        schedule:
+            interval: weekly
+            time: "04:00"
+        labels:
+            - "dependencies"
 
 updates:
     ## multi-ecosystem groupings
@@ -74,6 +80,21 @@ updates:
       cooldown:
           default-days: 7
 
+    # markdownlint: GH action & pre-commit hook (the action bundles markdownlint-cli2)
+    - package-ecosystem: github-actions
+      directory: "/"
+      patterns: ["DavidAnson/markdownlint-cli2-action"]
+      multi-ecosystem-group: "markdownlint"
+      cooldown:
+          default-days: 7
+
+    - package-ecosystem: pre-commit
+      directory: "/"
+      patterns: ["https://github.com/DavidAnson/markdownlint-cli2"]
+      multi-ecosystem-group: "markdownlint"
+      cooldown:
+          default-days: 7
+
     ## Remaining non multi-ecosystem groupings & defaults
 
     - package-ecosystem: docker
@@ -97,6 +118,7 @@ updates:
           default-days: 7
       ignore:
           - dependency-name: "crate-ci/typos"
+          - dependency-name: "DavidAnson/markdownlint-cli2-action"
       groups:
           github-actions:
               patterns: ["*"]
@@ -116,6 +138,7 @@ updates:
           - dependency-name: "https://github.com/adhtruong/mirrors-typos"
           - dependency-name: "https://github.com/astral-sh/ruff-pre-commit"
           - dependency-name: "https://github.com/pre-commit/mirrors-mypy"
+          - dependency-name: "https://github.com/DavidAnson/markdownlint-cli2"
       groups:
           pre-commit:
               patterns: ["*"]
