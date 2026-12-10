@@ -5,7 +5,7 @@ name = "beets-filetote"
 version = "1.3.9"
 description = "A beets plugin to copy/moves non-music extra files, attachments, and artifacts during the import process."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Gavin Tronset", email = "gtronset@gmail.com" }]
@@ -16,11 +16,11 @@ classifiers = [
     "Environment :: Console",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: Implementation :: CPython",
 ]
 dependencies = ["beets>=2.4.0", "mediafile>=0.12.0"]
@@ -44,6 +44,11 @@ test = [
 [build-system]
 requires = ["uv_build>=0.11.21,<0.14"]
 build-backend = "uv_build"
+
+[tool.uv]
+# beets v2.15+ requires Python 3.11.5+; the package itself still supports 3.11+.
+# TODO(gtronset): Remove once the minimum Python is >=3.11.5 (or 3.12).
+environments = ["python_full_version >= '3.11.5'"]
 
 [tool.uv.build-backend]
 module-name = "beetsplug"
@@ -69,7 +74,7 @@ line-length = 88
 # namespace-packages = ["beetsplug"]
 preview = true
 src = ["beetsplug", "tests", "typehints"]
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 ignore = [
@@ -136,11 +141,11 @@ keep-runtime-typing = true
 requires = ["tox>=4.22"]
 min_version = "4.22"
 env_list = [
-    "3.10",
     "3.11",
     "3.12",
     "3.13",
     "3.14",
+    "3.15",
     "beets-2_4",
     "beets-2_5",
     "beets-2_6",

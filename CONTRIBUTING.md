@@ -11,7 +11,7 @@ Testing and linting is performed with [`tox`] (`v4.22`+).
 [Installing `prek`] is also highly recommended, which will help automatically
 lint before committing.
 
-Filetote currently supports Python `3.10`+ and beets `v2.4`+ (tested through `v2.15`).
+Filetote currently supports Python `3.11`+ and beets `v2.4`+ (tested through `v2.15`).
 
 For general information of working with beets plugins, see the beets' documentation
 [For Developers].
@@ -114,7 +114,7 @@ Available `tox` environments:
 
 | Environment                | Description                                                |
 |----------------------------|------------------------------------------------------------|
-| `3.10` – `3.14`            | Test against a specific Python version                     |
+| `3.11` – `3.15`            | Test against a specific Python version                     |
 | `beets-2_4` – `beets-2_15` | Test with beets `~=2.4` through `~=2.15`, respectively     |
 | `beets-master`             | Test with beets from `master` branch                       |
 | `lint`                     | Lint source code (`ruff check`)                            |
@@ -211,3 +211,6 @@ Version support follows these guidelines:
   maintenance cost is low. Development and design decisions prioritize newer beets
   releases; older versions may be dropped when compatibility cost grows or when they
   no longer align with supported Python versions.
+- CI tests every supported Python version against the locked beets version. Each
+  supported beets version is also tested on the newest Python version that release
+  officially supports (per its PyPI classifiers).
