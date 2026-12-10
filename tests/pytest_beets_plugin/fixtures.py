@@ -62,8 +62,10 @@ def _beets_lib(
     lib_dir.mkdir(parents=True, exist_ok=True)
 
     lib_db = tmp_path / "testlib.blb"
-    lib = library.Library(util.bytestring_path(lib_db))
-    lib.directory = util.bytestring_path(lib_dir)
+
+    lib = library.Library(
+        util.bytestring_path(lib_db), directory=util.bytestring_path(lib_dir)
+    )
     lib.path_formats = [
         ("default", helpers.fmt_path("$artist", "$album", "$title")),
         ("singleton:true", helpers.fmt_path("singletons", "$title")),

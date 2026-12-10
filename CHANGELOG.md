@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Support beets v2.15 <https://github.com/gtronset/beets-filetote/pull/446>
+
 ## [1.3.9] - 2026-12-09
 
 ### Changed
