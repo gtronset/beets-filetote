@@ -35,7 +35,7 @@ updates:
 
     - package-ecosystem: pre-commit
       directory: "/"
-      patterns: ["adhtruong/mirrors-typos"]
+      patterns: ["https://github.com/adhtruong/mirrors-typos"]
       multi-ecosystem-group: "typos"
       cooldown:
           default-days: 7
@@ -52,7 +52,7 @@ updates:
 
     - package-ecosystem: pre-commit
       directory: "/"
-      patterns: ["astral-sh/ruff-pre-commit"]
+      patterns: ["https://github.com/astral-sh/ruff-pre-commit"]
       multi-ecosystem-group: "ruff"
       cooldown:
           default-days: 7
@@ -69,7 +69,7 @@ updates:
 
     - package-ecosystem: pre-commit
       directory: "/"
-      patterns: ["pre-commit/mirrors-mypy"]
+      patterns: ["https://github.com/pre-commit/mirrors-mypy"]
       multi-ecosystem-group: "mypy"
       cooldown:
           default-days: 7
@@ -97,6 +97,10 @@ updates:
           default-days: 7
       ignore:
           - dependency-name: "crate-ci/typos"
+      groups:
+          github-actions:
+              patterns: ["*"]
+              update-types: ["minor", "patch"]
 
     - package-ecosystem: pre-commit
       open-pull-requests-limit: 10
@@ -109,9 +113,13 @@ updates:
       cooldown:
           default-days: 7
       ignore:
-          - dependency-name: "adhtruong/mirrors-typos"
-          - dependency-name: "astral-sh/ruff-pre-commit"
-          - dependency-name: "pre-commit/mirrors-mypy"
+          - dependency-name: "https://github.com/adhtruong/mirrors-typos"
+          - dependency-name: "https://github.com/astral-sh/ruff-pre-commit"
+          - dependency-name: "https://github.com/pre-commit/mirrors-mypy"
+      groups:
+          pre-commit:
+              patterns: ["*"]
+              update-types: ["minor", "patch"]
 
     - package-ecosystem: uv
       open-pull-requests-limit: 10
@@ -128,3 +136,9 @@ updates:
       ignore:
           - dependency-name: "ruff"
           - dependency-name: "mypy"
+      groups:
+          # Dev tooling; beets and mediafile stay ungrouped as runtime dependencies.
+          dev-dependencies:
+              patterns: ["*"]
+              exclude-patterns: ["beets", "mediafile"]
+              update-types: ["minor", "patch"]
