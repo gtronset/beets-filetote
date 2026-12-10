@@ -28,6 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Use per-job uv caches in CI <https://github.com/gtronset/beets-filetote/pull/438>
 - Fix Dependabot pre-commit groupings and group minor/patch updates
   <https://github.com/gtronset/beets-filetote/pull/439>
+- Bump the "typos" group with 2 updates across multiple ecosystems <https://github.com/gtronset/beets-filetote/pull/443>
 
 ## [1.3.8] - 2026-12-09
 
