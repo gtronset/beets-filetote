@@ -23,11 +23,11 @@ jobs:
                 os: [ubuntu-24.04, windows-2025]
                 beets-version: ["latest"]
                 include:
-                    - python-version: "3.13"
+                    - python-version: "3.12" # Official Support for 3.12 starts with beets 2.3 (below minimum)
                       os: ubuntu-24.04
                       beets-version: "2.4"
                       toxenv: "beets-2_4"
-                    - python-version: "3.13"
+                    - python-version: "3.12"
                       os: ubuntu-24.04
                       beets-version: "2.5"
                       toxenv: "beets-2_5"
@@ -67,7 +67,7 @@ jobs:
                       os: ubuntu-24.04
                       beets-version: "2.14"
                       toxenv: "beets-2_14"
-                    - python-version: "3.14"
+                    - python-version: "3.15" # Official Support for 3.15 starts with beets 2.15
                       os: ubuntu-24.04
                       beets-version: "2.15"
                       toxenv: "beets-2_15"

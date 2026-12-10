@@ -211,3 +211,6 @@ Version support follows these guidelines:
   maintenance cost is low. Development and design decisions prioritize newer beets
   releases; older versions may be dropped when compatibility cost grows or when they
   no longer align with supported Python versions.
+- CI tests every supported Python version against the locked beets version. Each
+  supported beets version is also tested on the newest Python version that release
+  officially supports (per its PyPI classifiers).
