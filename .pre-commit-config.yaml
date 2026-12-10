@@ -31,7 +31,7 @@ repos:
             alias: format
 
     - repo: https://github.com/DavidAnson/markdownlint-cli2
-      rev: 341e2a331ba578029e66c2e01183e7a6b5ca9ab4 # v0.24.0
+      rev: d4df4cec471ce155946474590d7b95920f623ccb # v0.24.2
       hooks:
           - id: markdownlint-cli2
           - id: markdownlint-cli2
