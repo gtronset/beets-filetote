@@ -67,6 +67,10 @@ jobs:
                       os: ubuntu-24.04
                       beets-version: "2.14"
                       toxenv: "beets-2_14"
+                    - python-version: "3.14"
+                      os: ubuntu-24.04
+                      beets-version: "2.15"
+                      toxenv: "beets-2_15"
 
         env:
             TOXENV: ${{ matrix.toxenv || matrix.python-version }}
